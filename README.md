@@ -4,7 +4,7 @@ Information Systems Management student at Ben-Gurion University who designs AI t
 
 ## Selected work
 
-- [bgu-moodle-mcp](https://github.com/TalYanai/bgu-moodle-mcp) – read-only MCP server that lets an AI assistant read my university Moodle data, with a closed allowlist of eight tools.
+- [bgu-moodle-mcp](https://github.com/TalYanai/bgu-moodle-mcp) – a read-only MCP server over my university's Moodle and BGU Manager, a Hebrew desktop study app built on it: deadlines, real submission status, recordings, exams and a study agent that works from course files only. 49 offline tests.
 - [gymlog](https://github.com/TalYanai/gymlog) – offline-first workout log (PWA) with versioned sync and 91 automated tests.
 - [sti-war-room](https://github.com/TalYanai/sti-war-room) – multi-agent meeting room: four specialist agents (HR, project management, brand, design) share one thread, with scoped files, local RAG and a cost meter.
 - [AI_AGENTS](https://github.com/TalYanai/AI_AGENTS) – case studies of AI assistants and automations: a Make sign-up automation with a chat-assistant prototype, and five agent patterns.
